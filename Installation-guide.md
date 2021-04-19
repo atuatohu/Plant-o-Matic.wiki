@@ -1,3 +1,4 @@
+### wiringPi
 
 Usually, **wiringPi** is pre-installed with standard Raspbian systems. To check this, run the following command in Terminal:
 ```
@@ -9,7 +10,7 @@ sudo apt-get install wiringPi
 ```
 For detailed instruction, visit this [page](http://wiringpi.com/download-and-install/).
 
-
+### nginx
 To install **nginx** run the following command in Terminal:
 ```
 sudo apt-get install nginx
@@ -22,17 +23,22 @@ By default, NGINX puts a test HTML file in the web folder.
 This default web page is served when you browse to http://localhost/ on the board itself, or RPi's IP address from another computer on the network. 
 To find the RPi's IP address, type ```hostname -I``` in the Terminal.
 
+### CMake
+
 To install **CMake**, run the following command in Terminal:
 ```
 sudo apt-get install cmake
 ```
+### git
 
 To install **git**, run:
 ```
 apt-get install git
 ```
 
-Enable the **SPI** interface. This is needed for data communication between ADC (MCP3008) and Raspberry Pi. 
+### SPI
+
+Enable the [SPI](https://learn.sparkfun.com/tutorials/serial-peripheral-interface-spi/all) interface. This is needed for the data communication between MCP3008 ADC and Raspberry Pi. This will allow RPi board to read data from analog sensors.
 ```
 sudo raspi-config
 ```

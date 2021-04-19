@@ -48,8 +48,8 @@ Enable the [SPI](https://learn.sparkfun.com/tutorials/serial-peripheral-interfac
 sudo raspi-config
 ```
 <p>This will launch the raspi-config utility.</p> 
-<p>There, select “Interfacing Options”. Highlight the “SPI” option and activate “&ltSelect&gt”.</p>
-<p>After activating “&ltYes&gt” and rebooting RPi, the interface will be enabled.</p>
+<p>There, select “Interfacing Options”. Highlight the “SPI” option and activate “Select”.</p>
+<p>After activating "Yes" and rebooting RPi, the interface will be enabled.</p>
 
 ### FastCGI
 
